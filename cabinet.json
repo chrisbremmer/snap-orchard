@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-snap-orchard-383c68c0",
+  "title": "Snap Orchard",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-snap-orchard-383c68c0-a.gbc",
+      "sha256": "383c68c0c87f32b2b8e23bcd11458cd85dcd78c7b92f076b386c8bff9c6a2da3",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Orchard puzzle"
+  ],
+  "description": "Each pick closes the gap and advances both neighbors. Buds swell, striped fruit ripens and red apples burst. Watch the green pluses and red crosses before you pick.",
+  "controls": [
+    "Left / Right move along the branch",
+    "Up / Down jump to the previous or next red apple",
+    "A picks a red apple, advances or retries",
+    "B undoes one pick, even after a loss",
+    "Start begins or resets the tree",
+    "Select opens the field guide. Press Start there for a first-pick hint and B to return."
+  ],
+  "instructions": "Fill the jam jars on all nine trees before you run out of red apples.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/snap-orchard",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
